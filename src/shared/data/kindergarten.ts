@@ -11,7 +11,7 @@ export const kindergarten = {
   pupilsCount: 50,
   meals: 5,
   hours: { opens: "07:30", closes: "17:00" },
-  phone: { display: "+7 701 338 03 13", tel: "+77013380313", wa: "77013380313" },
+  phone: { display: "+7 701 338 03 18", tel: "+77013380318", wa: "77013380318" },
   instagram: {
     handle: "@timosh.mirza",
     url: "https://www.instagram.com/timosh.mirza/",
